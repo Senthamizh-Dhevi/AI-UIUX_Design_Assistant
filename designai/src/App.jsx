@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import "./index.css";
-import generateDesign from "./services/aiService";
+import generateDesign, { API_URL } from "./services/aiService";
 import {
   saveProject,
   getUserProjects,
@@ -193,7 +193,7 @@ const handleAIEdit = async () => {
 
   try {
     const response = await fetch(
-      "http://localhost:5000/api/edit-design",
+      `${API_URL}/api/edit-design`,
       {
         method: "POST",
         headers: {

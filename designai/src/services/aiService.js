@@ -1,6 +1,9 @@
+export const API_URL =
+  import.meta.env.VITE_API_URL || "http://localhost:5000";
+
 const generateDesign = async (projectData) => {
   const response = await fetch(
-    "http://localhost:5000/api/generate-design",
+    `${API_URL}/api/generate-design`,
     {
       method: "POST",
 
